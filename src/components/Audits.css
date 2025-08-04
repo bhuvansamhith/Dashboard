@@ -1,0 +1,221 @@
+.audits-container{
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+.audit-barchart1{
+    border-radius: 15px;
+    padding: 10px;
+    background-color: white;
+}
+
+
+
+.audit-legend{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.audit-barchart2{
+    /* background-color: bisque; */
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.bigbox {
+  background-color: white;
+  /* padding: 20px; */
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 0px;
+  box-sizing: border-box;
+}
+
+.total-audit {
+    flex: 1 1 48%;
+    border: 1px solid transparent;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: white;
+}
+
+
+.total-audit1{
+    /* height: 100%; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* gap: 70px; */
+    width: 100%;
+    /* background-color: red; */
+}
+
+
+.subinternal-audit1{
+    flex: 1 1 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* background-color: bisque; */
+    gap: 20px;
+}
+.subtotal-audit1{
+    /* background-color: blue; */
+    /* width: 100%; */
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.legend-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:15px;
+}
+
+.Completed-color{
+    background-color: rgb(62, 235, 62);
+}
+.Inprogress-color{
+    background-color: yellow;
+}
+.Pending-color{
+    background-color: red;
+}
+.Completedcolor{
+    color: rgb(62, 235, 62) ;
+}
+.Inprogresscolor{
+    color: yellow;
+}
+.Pendingcolor{
+    color: red;
+}
+h2{
+    font-size: larger;
+}
+
+.subtotal-audit2{
+    width: 40%;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+    /* margin-bottom: 30px; */
+}
+
+.internal-audit{
+    flex: 1 1 14%;
+    border: 1px solid transparent;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 25px;
+    background-color: white;
+}
+
+p{
+    font-size: small;
+}
+
+
+.internal-audit1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.audit-barchart3{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+@media (max-width:425px) {
+    .audit-barchart1{
+        padding: 2;
+    }
+}
+
+@media (max-width:435px) {
+
+    .audit-barchart2 .total-audit{
+        gap: 15px;
+    padding: 10px;
+    /* background-color: aqua; */
+  }
+  .bigbox{
+    flex-direction: column;
+    gap: 10px;
+  }
+  .subtotal-audit2{
+    width: 100%;
+    /* background-color: red; */
+    flex-direction: row;
+  }
+}
+
+@media (max-width: 768px) {
+  
+
+  .total-audit,
+  .internal-audit {
+    width: 100%;
+  }
+}
+
+.audit-barchart3 {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.audit-barchart3 .internal-audit {
+  flex: 1 1 30%;
+  min-width: 250px;
+}
+
+
+
+
+@media (max-width: 1024px) {
+    .audit-barchart2{
+        flex-direction: column;
+    }
+  .audit-barchart3 {
+    /* width: 100%; */
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+  .audit-barchart3 .internal-audit {
+    width: 100%;
+    min-width: unset;
+  }
+}

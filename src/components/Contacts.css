@@ -1,0 +1,132 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.content-container {
+  padding: 20px;
+  /* background-color: red; */
+  background-color: #f0f8ff;
+  height: 100vh;
+  /* overflow-y: auto; */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  /* background-color: #0540F2; */
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+  /* background-color: #333; */
+}
+
+.profile-section {
+  display: flex;
+  align-items: center;
+}
+
+.search-input {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 2px solid #B2C4FB;
+  outline: none;
+  font-size: 14px;
+  transition: box-shadow 0.2s;
+}
+
+
+
+
+.filters-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.dropdowns {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.dropdowns select {
+  padding: 10px 15px;
+  border-radius: 30px;
+  border: 2px solid #2196F3;
+  background-color: #e3f2fd;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s;
+}
+
+.dropdowns select:hover {
+  background-color: #bbdefb;
+}
+.add-client-btn {
+  padding: 12px 24px;
+  border-radius: 30px;
+  background-color: #0540F2;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  margin-top: 10px;
+}
+
+.add-client-btn:hover {
+  background-color:#B2C4FB;
+  transform: scale(1.05);
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.contacts-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.contacts-table th {
+  background-color: #c8d5fe;
+  color: #fff;
+  padding: 12px;
+  font-size: 14px;
+  text-align: left;
+  transition: background-color 0.2s;
+}
+
+.contacts-table th:hover {
+  background-color: #B2C4FB;
+}
+
+.contacts-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.contacts-table tbody tr {
+  background-color: #e3f2fd;
+}
+
+.contacts-table tbody tr:hover {
+  background-color:#f5f8fa ;
+}

@@ -1,0 +1,11 @@
+.expense-card{
+    width: 100%;
+}
+
+
+.expense-card h2 {
+  margin-bottom: 10px;
+  color: #222;
+}
+
+
